@@ -1,0 +1,4 @@
+function Header({ query, setQuery, onHome }) {
+  return <header className="topbar"><div className="topbar-inner"><button className="brand" onClick={onHome} aria-label="Letters home"><span className="brand-mark">l<span>✳</span></span><span className="brand-name">letters<span>.</span><small>a little corner of yours</small></span></button><label className="search-box"><span>⌕</span><input value={query} onChange={event => setQuery(event.target.value)} placeholder="Search stories and friends..." aria-label="Search"/><kbd>⌘ K</kbd></label><div className="top-actions"><button className="icon-button notification-button" aria-label="Notifications" title="Notifications">♧<i/></button><button className="profile-button" aria-label="Your profile"><span className="avatar avatar-peach">Y</span><span className="profile-label">Hello, you</span><span className="chevron">⌄</span></button></div></div></header>;
+}
+export default Header;
